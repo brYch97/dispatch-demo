@@ -1,0 +1,4 @@
+import{j as o}from"./main.esm-ttAXALcP.js";import{X as m}from"./XrmFormXmlBuilderStory-B1H1DIG3.js";import"./monacoEditor-luECOzfm.js";import"./useTheme-DuvqRX2x.js";import"./index.esm-BHtR6YRZ.js";import"./QuickFindAdapter-DCZSwKTG.js";import"./Grid-BvZxkdVF.js";import"./RuntimeHost-BNM_BiQE.js";import"./Panel-yB5IZdOJ.js";import"./createRowSelectionModule-CWA467yz.js";import"./Ribbon-DUqF1tbB.js";import"./createMemoryRecord-CEFCplBW.js";import"./XrmForm-HB1aE10s.js";import"./Stack-BhbBzBGI.js";const f={title:"Controls/Form/Form builder",parameters:{layout:"fullscreen"}},r={name:"Form builder",render:()=>o.jsx(m,{})};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`{
+  name: 'Form builder',
+  render: () => <XrmFormXmlBuilderStory />
+}`,...r.parameters?.docs?.source}}};const B=["FormBuilder"];export{r as FormBuilder,B as __namedExportsOrder,f as default};
