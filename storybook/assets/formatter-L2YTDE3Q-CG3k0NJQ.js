@@ -1,0 +1,1 @@
+import{d as i,b as m,r as t}from"./main-Dwq6lLIb.js";import"./preload-helper-BR0tG-Yr.js";import"./main.esm-CDRCIV8H.js";var a=m(t(),1),d=(0,a.default)(2)(async(e,r)=>e===!1?r:i(r));export{d as formatter};
